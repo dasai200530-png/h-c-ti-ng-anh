@@ -50,7 +50,7 @@ Reply with only one JSON object: {"en": your reply in Simplified Chinese, "py": 
   ja: {
     code: "ja", name: "tiếng Nhật", title: "Tiếng Nhật", speech: "ja-JP", content: "content-ja.json",
     pairs: "Nghe phân biệt âm và độ dài", pairTab: "Cặp âm", pairHead: "Cặp dễ lẫn",
-    more: "Đang có đủ 355 bài: bảng chữ kana, N5, N4 và N3, gồm đủ 612 kanji của ba cấp. Từ vựng N3 đang được thêm: còn khoảng 600 từ trong danh sách hay gặp chưa có bài.",
+    more: "Đang có đủ 415 bài: bảng chữ kana, N5, N4 và N3, gồm đủ 612 kanji của ba cấp. Khoảng 300 từ N3 trong danh sách hay gặp chưa có bài riêng, chạm vào từ trong câu để xem nghĩa.",
     compare: "Đếm nhịp: âm dài, っ và ん đều chiếm trọn một nhịp. Giọng mình có đủ nhịp như giọng mẫu không?",
     write: "Kana, chữ Hán hoặc romaji",
     heard: "Máy tự chọn chữ Hán hay kana, nên chưa khớp cũng chưa chắc bạn đọc sai.",
